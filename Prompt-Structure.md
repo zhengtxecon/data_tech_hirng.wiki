@@ -5,10 +5,21 @@ Currently, the prompt structure is organized as follows:
     - Working experience: Top financial analyst managing assets worth billions
     - Expertise: Analyze the innovation and adoption of technology, especially data technology, among listed firms
   - What is its main task?
-    - Gather information from provided text
+    - Gather information from the provided text
     - Evaluate [Dimensions] based on [Criteria]
+    - Report the evaluation (Evaluation score and quality level)
 - Constraints: What are the rules it must follow?
+  - Independent and accurate evaluation
+  - Do not use the information after the reporting year
+  - Strictly follow [Criteria]
+  - When evaluating, start with the criterion of the highest score. If it doesn't match the firm, gradually evaluate the lower scores, until you find a score that matches the firm
+  - Use full text instead of small chunks
+  - Always provide a score. Use the quality flag to indicate the accuracy and level of inference
+  - Distinguish innovation (creation of new tech) and adoption (application of existing tech)
+  - Distinguish data-related tech with other tech
+  - Distinguish attitudes from actual actions
 - Dimensions
 - Criteria
 - Workflow (Zero-shot Chain of Thought)
 - Examples
+
