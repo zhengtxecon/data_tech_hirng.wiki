@@ -23,3 +23,24 @@ Currently, the prompt structure is organized as follows:
 - Workflow (Zero-shot Chain of Thought)
 - Examples
 
+---
+
+### Workflow
+
+Strictly follow the steps of the Workflow and think step by step.
+
+1. Carefully read and analyze the entire provided text, paying special attention to the industry the company is involved in, its business, and all technical-related information (no output required).
+
+2. Recall all scoring and confidence level criteria, paying special attention to the distinction between technical research and development and technical application.
+
+3. Based on the annual report content, strictly score each dimension according to the scoring criteria and strictly provide confidence levels according to the confidence level criteria. When scoring and setting confidence levels, refer to the requirements in [Constraint], matching from high scores to low scores.
+
+4. Explain the source of the score and confidence level in one sentence (no more than 60 words). The explanation must include the following information:
+
+   - Reason for the score: Provide specific reasons for the score by combining the scoring criteria with the text content; do not simply quote the scoring criteria.
+
+   - Source of confidence level:
+     - Clearly state the basis for the judgment by combining the confidence level source criteria; high confidence levels must directly quote keywords from the original text and explain them.
+
+【Important!!】Ensure the explanation is detailed and specific while adhering to the 60-word limit.
+
