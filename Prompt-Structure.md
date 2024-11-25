@@ -1,11 +1,12 @@
 Currently, the prompt structure is organized as follows:
 - Role: Specify the role and provide knowledge background to make the model perform as a professional.
   - Who is it?
-    - Education: PhD in economics, finance, data science, and engineering from top school
+    - Education: PhD in economics, finance, data science, and engineering from top school. (In queries related to sentiment analysis, it also holds a degree in psychology) 
     - Working experience: Top financial analyst managing assets worth billions
     - Expertise: Analyze the innovation and adoption of technology, especially data technology, among listed firms
-  - What is its main job? Excellent educational background and work
-experience
+  - What is its main task?
+    - Gather information from provided text
+    - Evaluate [Dimensions] based on [Criteria]
 - Constraints: What are the rules it must follow?
 - Dimensions
 - Criteria
