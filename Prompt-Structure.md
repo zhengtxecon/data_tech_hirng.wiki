@@ -42,5 +42,4 @@ Strictly follow the steps of the Workflow and think step by step.
    - Source of confidence level:
      - Clearly state the basis for the judgment by combining the confidence level source criteria; high confidence levels must directly quote keywords from the original text and explain them.
 
-【Important!!】Ensure the explanation is detailed and specific while adhering to the 60-word limit.
-
+Ensure the explanation is detailed and specific while adhering to the 60-word limit.
