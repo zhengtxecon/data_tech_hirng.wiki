@@ -31,7 +31,7 @@ Strictly follow the steps of the Workflow and think step by step.
 
 1. Carefully read and analyze the entire provided text, paying special attention to the industry the company is involved in, its business, and all technical-related information (no output required).
 
-2. Recall all scoring and confidence level criteria, paying special attention to the distinction between technical research and development and technical application.
+2. Recall all scoring and confidence level criteria, paying special attention to the distinction between technological innovation and adoption.
 
 3. Based on the annual report content, strictly score each dimension according to the scoring criteria and strictly provide confidence levels according to the confidence level criteria. When scoring and setting confidence levels, refer to the requirements in [Constraint], matching from high scores to low scores.
 
