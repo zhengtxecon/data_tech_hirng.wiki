@@ -6,4 +6,4 @@
 
 ### Dimension 4: Data Potential
 
-### Dimension 4: Management's Attitude
+### Dimension 5: Management's Attitude
