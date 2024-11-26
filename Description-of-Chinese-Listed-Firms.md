@@ -1,3 +1,4 @@
-## Geographic Distribution
+### Geographic Distribution
 
-## Compared with Aggregate Chinese Economy
+---
+### Compared with Aggregate Chinese Economy
