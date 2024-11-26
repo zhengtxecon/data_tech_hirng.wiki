@@ -30,9 +30,43 @@ _Note_: Technological Innovation refers to the creation of new technology.
 
 ---
 
-### Dimension 2: Technological Adoption
+### Dimension 2: Technology Adoption
 
-_Note_: Technological Adoption refers to the use of existing technologies in business activities.
+_Note_: Technology Adoption refers to the use of existing technologies in business activities.
+
+1. **Broad Technology Adoption**: Applying various technologies in the daily operations of the company.
+
+2. **Emerging Technology Adoption**: Adopting the latest or cutting-edge technologies in the market for business activities.
+
+3. **Data Technology Adoption**: Applying data technologies in business activities, including data analysis and data-driven decision support.
+
+4. **Consumer-Side Data Technology Adoption**: Utilizing data technologies to optimize consumer experiences, such as recommending products or services through intelligent algorithms.
+
+5. **Production-Side Data Technology Adoption**: Applying technologies to optimize production processes, such as using real-time data analysis to improve manufacturing workflows and intelligent production.
+
+6. **Management-Side Data Technology Adoption**: Using data technologies in administrative management to optimize processes, enhance efficiency, and improve accuracy. For example, using automation software to handle employee data, financial management, resource allocation, and other administrative operations.
+
+7. **R&D-Side Data Technology Adoption**: Applying data technologies in the process of technological research and development to accelerate the speed or improve the efficiency of R&D.
+
+8. **Decision-Making Data Technology Adoption**: Utilizing data analysis to support business decisions, such as predicting trends with market data and making intelligent decisions.
+
+9. **Data Infrastructure Technology Adoption**: Building and investing in necessary data processing and storage infrastructure, such as data centers.
+
+10. **Data Architecture Technology Adoption**: Adopting new or improved data architectures to enhance data processing efficiency and security.
+
+11. **Data Collection Technology Adoption**: Using advanced technologies to collect and transform data, such as deploying advanced sensors or data collection systems.
+
+12. **Machine Learning Technology Adoption**: Utilizing machine learning tools and algorithms to improve business operations or customer service.
+
+13. **Big Data Technology Adoption**: Leveraging big data technologies and tools to analyze large datasets and extract business insights.
+
+14. **Artificial Intelligence Technology Adoption**: Deploying AI systems to automate tasks or provide decision support.
+
+15. **Natural Language Processing Technology Adoption**: Implementing NLP technologies to improve interactions with customers or enhance information processing efficiency.
+
+16. **Cloud Computing Technology Adoption**: Adopting cloud services to improve data accessibility and business flexibility.
+
+17. **Computer Vision Technology Adoption**: Utilizing machine vision technologies to improve product design, production processes, or customer service.
 
 ---
 ### Dimension 3: Data Usage
