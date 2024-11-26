@@ -18,7 +18,7 @@ Currently, the prompt structure is organized as follows:
   - Distinguish innovation (creation of new tech) and adoption (application of existing tech)
   - Distinguish data-related tech with other tech
   - Distinguish attitudes from actual actions
-- Dimensions
+- Dimensions: See more details here.
 - Criteria
 - Workflow (Zero-shot Chain of Thought)
 - Examples
