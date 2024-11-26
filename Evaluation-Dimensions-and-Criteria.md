@@ -6,7 +6,7 @@ _Note_: Technological Innovation refers to the creation of new technology.
 
 2. **Data Technology R&D**: Comprehensive evaluation of R&D in all data-related technologies, including but not limited to the development of software and hardware for data, data collection, architecture, and processing technologies.
 
-3. **Data-Related Hardware Research and Development**: Development of hardware technologies that support data-related technologies, including but not limited to the design and manufacturing processes of various computer hardware (such as CPU, GPU, memory, hard drives, and other chip-based semi-finished products), sensors (used for environmental perception), and integrated circuits.
+3. **Data-Related Hardware R&D**: Development of hardware technologies that support data-related technologies, including but not limited to the design and manufacturing processes of various computer hardware (such as CPU, GPU, memory, hard drives, and other chip-based semi-finished products), sensors (used for environmental perception), and integrated circuits.
 
 4. **Data-Related Software Research and Development**: Development of software technologies that support data-related technologies, including but not limited to data analysis, storage, and management software, visualization software, and data integration software.
 
