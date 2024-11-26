@@ -86,6 +86,14 @@ _Note_: Technology Adoption refers to the use of existing technologies in busine
 ---
 ### Dimension 5: Management's Attitude
 
+1. **Attitude Towards Current Enterprise Data Technologies**: Evaluate the management's attitude and expected impact of data technologies in the current business operations, distinguishing data technologies from other technologies.
+
+2. **Attitude Towards Future Enterprise Data Technologies**: Analyze the management's attitude and expectations towards data technologies based on the company's long-term strategy and outlook, distinguishing data technologies from other technologies.
+
+3. **Attitude Towards Current Industry Data Technologies**: Assess the management's emotional response to the current state of data technology application and development within the industry, distinguishing data technologies from other technologies.
+
+4. **Attitude Towards Future Industry Data Technologies**: Evaluate the management's view on the role and importance of data technologies in the future development of the entire industry, distinguishing data technologies from other technologies.
+
 ---
 ### Other
 
