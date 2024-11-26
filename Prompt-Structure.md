@@ -18,7 +18,7 @@ Currently, the prompt structure is organized as follows:
   - Distinguish innovation (creation of new tech) and adoption (application of existing tech)
   - Distinguish data-related tech with other tech
   - Distinguish attitudes from actual actions
-- Dimensions: See more details here.
+- Dimensions: See more details [here](https://github.com/zhengtxecon/data_tech_hirng/wiki/Evaluation-Dimensions).
 - Criteria
 - Workflow (Zero-shot Chain of Thought)
 - Examples
