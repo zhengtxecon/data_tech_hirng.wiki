@@ -26,7 +26,7 @@ _Note_: Technological Innovation refers to the creation of new technology.
 
 12. **Cloud Computing Technology R&D**: Cloud computing is a model for on-demand access and management of shared computing resources (such as networks, servers, storage, applications, and services).
 
-13. **Machine Vision Technology R&D**: Machine vision is an artificial intelligence technology that enables computers to "see" and understand images and videos through computers and corresponding software.
+13. **Computer Vision Technology R&D**: Computer vision is an artificial intelligence technology that enables computers to "see" and understand images and videos through computers and corresponding software.
 
 ---
 
