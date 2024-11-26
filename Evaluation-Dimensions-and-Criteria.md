@@ -85,3 +85,8 @@ _Note_: Technology Adoption refers to the use of existing technologies in busine
 
 ---
 ### Dimension 5: Management's Attitude
+
+---
+### Other
+
+1. **Data Provider**: Evaluate whether the company trades data as a commodity.
