@@ -71,7 +71,17 @@ _Note_: Technology Adoption refers to the use of existing technologies in busine
 ---
 ### Dimension 3: Data Usage
 
+1. **Data Accumulation Status**: Evaluate the current data accumulation situation within the company's business operations.
+2. **Data Usage Status**: Evaluate the current data usage situation within the company's business operations.
+
+---
+
 ### Dimension 4: Data Potential
+
+1. **Data Accumulation Potential**: Assess the potential data accumulation capacity of the company based on its main business, potential data volume, and frequency.
+
+2. **Data Usage Potential**: Assess the compatibility of the company's business and industry with data-driven approaches to determine the potential for data usage.
+
 
 ---
 ### Dimension 5: Management's Attitude
