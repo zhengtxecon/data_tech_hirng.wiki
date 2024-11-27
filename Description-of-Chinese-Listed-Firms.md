@@ -5,6 +5,11 @@
 - Widely distributed across almost all regions
 - Especially concentrated along ast coast 
 
+![image](https://github.com/user-attachments/assets/b4d44220-12bc-4709-986d-f1fce4f45a39)
+
+- Similar in terms of total sales
+
+
 ---
 ### Summary Statistics
 
